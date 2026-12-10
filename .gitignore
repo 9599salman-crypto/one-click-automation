@@ -1,0 +1,15 @@
+__pycache__/
+*.py[cod]
+*.pyc
+.venv/
+venv/
+.env
+output/
+downloads/
+backup/
+.trash/
+*.zip
+*.log
+.DS_Store
+Thumbs.db
+desktop.ini

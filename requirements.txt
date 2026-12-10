@@ -1,0 +1,38 @@
+# ----------------------------------------------------------
+# OPTIONAL dependencies - install only what you need.
+# Every script runs on the Python standard library first.
+# If a script needs an extra package, it tells you exactly
+# what to install when you run it.
+# ----------------------------------------------------------
+
+# Images / screenshots / GIFs
+Pillow>=10.0
+
+# PDF tools
+pypdf>=4.0
+
+# Excel tools
+openpyxl>=3.1
+
+# Word / PowerPoint text extraction
+python-docx>=1.1
+python-pptx>=0.6.23
+
+# Web / scraping
+requests>=2.31
+beautifulsoup4>=4.12
+
+# Clipboard tools
+pyperclip>=1.8
+
+# System monitoring
+psutil>=5.9
+
+# QR codes
+qrcode>=7.4
+
+# Media download
+yt-dlp>=2024.4.30
+
+# Auto typing
+pyautogui>=0.9.54
